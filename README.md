@@ -1,160 +1,135 @@
-# AI/ML Portfolio — Boreddygari Siddeswar Reddy
+# AI/ML & Data Science Portfolio
+### Boreddygari Siddeswar Reddy
+**AI/ML Engineer | Data Scientist**
 
-### AI/ML Engineer | Data Scientist | Machine Learning • Generative AI • MLOps
+**Python • SQL • Data Analysis • Machine Learning • Generative AI • MLOps**
 
-I build practical AI/ML solutions that move from **data analysis and experimentation toward production-oriented applications**.
+A practical portfolio demonstrating the development of data-driven solutions, from raw data exploration and statistical analysis to machine learning, intelligent applications, and production-oriented engineering.
 
-My portfolio focuses on Machine Learning, Data Science, Generative AI, NLP, and MLOps, with a particular interest in **FinTech and Banking applications**.
+The projects cover different problem areas and industries, with an emphasis on strong technical fundamentals, reproducible workflows, meaningful evaluation, and practical applications.
+
+**Live Portfolio:** https://ai-ml-portfolio-rose.vercel.app/
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm an **AI ML Computational Science Associate at Accenture**, focused on developing my expertise across the end-to-end AI/ML lifecycle.
+I'm **Boreddygari Siddeswar Reddy**, currently working as an **AI/ML Computational Science Associate at Accenture**.
 
-My current technical focus includes:
+My primary technical focus is:
 
-- Machine Learning and Data Science
-- Python and SQL
-- Exploratory Data Analysis and feature engineering
-- Classification and regression
-- Deep Learning
-- NLP and Generative AI
-- Retrieval-Augmented Generation (RAG)
-- LLM-based applications and AI agents
-- FastAPI and backend development
-- Docker and cloud technologies
-- MLOps and CI/CD
+- Python programming and SQL
+- Data cleaning and exploratory data analysis
+- Statistics and data visualization
+- Feature engineering and predictive modelling
+- Machine learning and model evaluation
+- Deep learning and natural language processing
+- Generative AI and retrieval-augmented generation
+- API development, deployment, and MLOps
 
-My goal is to build systems that demonstrate not only **model-building ability**, but also **data understanding, software engineering, deployment, and production ML practices**.
+I enjoy working across the data science and machine learning lifecycle, from understanding a problem and exploring data to developing models and building practical applications.
+
+I'm open to opportunities across industries where I can apply Python, SQL, Data Science, and Machine Learning to solve real-world problems.
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-## 01 — Credit Card Fraud Detection
+### 01 — Credit Card Transaction Analysis & Fraud Detection
 
-**FinTech | Machine Learning | Classification**
+**FinTech | Data Analysis | Machine Learning | API Development**
 
-An end-to-end fraud detection project analyzing **10,000 synthetic credit-card transactions**.
+An end-to-end fraud detection project using **10,000 synthetic credit card transactions**.
 
-### What I built
+**What I implemented**
+- Exploratory data analysis and data-quality validation
+- Investigation of fraud patterns and transaction characteristics
+- Feature engineering and one-hot encoding
+- Logistic Regression classification
+- Evaluation using ROC-AUC, precision, recall, F1-score, and confusion matrices
+- Business-oriented decision-threshold analysis
+- Model serialization using Joblib
+- FastAPI prediction service
+- Automated API testing with Pytest
+- Docker deployment with health checks
 
-- Performed exploratory data analysis
-- Investigated fraud patterns across:
-  - Transaction timing
-  - Transaction amount
-  - Foreign transactions
-  - Location mismatch
-  - Device trust score
-  - Transaction velocity
-- Analyzed severe class imbalance
-- Built a Logistic Regression classification model
-- Evaluated performance using ROC-AUC, precision, recall, F1-score, and confusion matrices
-- Performed decision-threshold analysis
-- Persisted the trained model using Joblib
-
-### Results
+**Results**
 
 | Metric | Result |
 |---|---:|
-| ROC-AUC | **0.9944** |
-| Accuracy | **99.30%** |
-| Fraud Recall @ 0.30 threshold | **73.33%** |
-| Fraud Precision @ 0.30 threshold | **66.67%** |
+| ROC-AUC | 0.9944 |
+| Accuracy | 99.30% |
+| Fraud Recall at 0.30 threshold | 73.33% |
+| Fraud Precision at 0.30 threshold | 66.67% |
 
-### Key takeaway
+**Key takeaway:** Threshold selection is important in imbalanced fraud detection. Accuracy alone does not adequately represent the model's ability to identify fraudulent transactions.
 
-The project demonstrates the importance of **threshold selection in imbalanced fraud detection**, where maximizing accuracy alone can hide missed fraud cases.
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Joblib, FastAPI, Pytest, Docker.
 
-### Technologies
-
-`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn` `Jupyter` `Joblib`
-
-### Project
-
-[View Credit Card Fraud Detection Project](projects/01-python-data-analysis)
+[Explore Project 01](projects/01-python-data-analysis/)
 
 ---
 
-# 02 — Online Retail Data Cleaning & EDA
+### 02 — Online Retail Data Cleaning & Exploratory Data Analysis
 
-**Data Science | Data Cleaning | Exploratory Data Analysis**
+**Data Science | Data Cleaning | Exploratory Data Analysis | Business Insights**
 
-An end-to-end analysis of the **UCI Online Retail dataset containing 541,909 transaction records**.
+An end-to-end analysis of **541,909 transactions** from the UCI Online Retail dataset.
 
-### What I built
+**What I implemented**
+- Data-quality assessment and missing-value analysis
+- Duplicate record investigation and removal
+- Customer identifier analysis
+- Return and cancellation investigation
+- Zero-price and negative-price transaction analysis
+- Sales and product performance analysis
+- Geographic sales analysis
+- Customer purchasing behaviour analysis
+- Customer frequency segmentation
+- Customer-value concentration analysis
+- Customer return behaviour investigation
 
-- Performed data-quality assessment
-- Investigated missing values
-- Identified and removed exact duplicate records
-- Investigated missing customer identifiers
-- Analyzed returns and cancellations
-- Investigated zero-price transactions
-- Investigated negative-price accounting adjustments
-- Analyzed transaction-value distributions
-- Analyzed monthly sales trends
-- Performed geographic sales analysis
-- Analyzed product performance
-- Analyzed customer purchasing behavior
-- Segmented customers by purchase frequency
-- Analyzed customer-value concentration
-- Investigated customer return behavior
-
-### Key Results
+**Results**
 
 | Metric | Result |
 |---|---:|
-| Original records | **541,909** |
-| Cleaned records | **536,639** |
-| Exact duplicates removed | **5,268** |
-| Identifiable customers | **4,372** |
-| UK share of transaction value | **84.01%** |
-| Top 10% customer value share | **60.10%** |
-| Frequent customers | **537** |
-| Frequent-customer value share | **58.78%** |
+| Original records | 541,909 |
+| Cleaned records | 536,639 |
+| Exact duplicates removed | 5,268 |
+| Identifiable customers | 4,372 |
+| UK share of transaction value | 84.01% |
+| Top 10% customer value share | 60.10% |
+| Frequent customers | 537 |
+| Frequent-customer value share | 58.78% |
 
-### Key takeaway
+**Key takeaway:** Customer value was concentrated among frequent customers. Approximately 12.28% of identifiable customers contributed 58.78% of identifiable-customer transaction value.
 
-Customer value is highly concentrated: only **12.28% of identifiable customers** were classified as frequent customers, yet they contributed approximately **58.78% of identifiable-customer transaction value**.
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Excel.
 
-### Technologies
-
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Jupyter` `Excel`
-
-### Project
-
-[View Online Retail Data Cleaning & EDA Project](projects/02-data-cleaning-eda)
+[Explore Project 02](projects/02-data-cleaning-eda/)
 
 ---
 
-# 🧠 AI/ML Project Roadmap
+## 🧠 Six Flagship Projects
 
-I'm building the portfolio progressively across the complete AI/ML lifecycle.
+The portfolio is organised around six projects that demonstrate complementary technical capabilities.
 
-| Project | Focus | Status |
-|---|---|---|
-| 01 | Python Data Analysis / Fraud Detection | ✅ Completed |
-| 02 | Data Cleaning & Exploratory Data Analysis | ✅ Completed |
-| 03 | House Price Prediction | 🔜 Planned |
-| 04 | Customer Churn Prediction | 🔜 Planned |
-| 05 | Credit Card Fraud Detection — Advanced ML | 🔜 Planned |
-| 06 | Deep Learning Image Classification | 🔜 Planned |
-| 07 | NLP Text Classification | 🔜 Planned |
-| 08 | RAG Document Assistant | 🔜 Planned |
-| 09 | LLM AI Agent | 🔜 Planned |
-| 10 | Production MLOps Pipeline | 🔜 Planned |
+| No. | Project | Main Technical Focus | Status |
+|---|---|---|---|
+| 01 | Credit Card Fraud Detection | Python, EDA, Classification, API, Docker | ✅ Completed |
+| 02 | Online Retail Analytics | Python, Data Cleaning, EDA, Business Analysis | ✅ Completed |
+| 03 | House Price Prediction | Regression, Feature Engineering, Model Evaluation | 🔄 In Progress |
+| 04 | Customer Churn Prediction | Classification, Imbalanced Data, Explainability | 🔜 Planned |
+| 05 | RAG Document Intelligence Assistant | NLP, LLMs, Embeddings, Vector Search, RAG | 🔜 Planned |
+| 06 | Production ML/AI Platform | SQL, FastAPI, Docker, Cloud, MLOps | 🔜 Planned |
 
-The roadmap is intentionally designed to progress from:
-
-**Data → ML → Deep Learning → NLP → Generative AI → AI Engineering → MLOps**
+The projects will progressively demonstrate data analysis, predictive modelling, intelligent applications, and production-oriented engineering.
 
 ---
 
-# 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-## Programming & Data
-
+### Programming & Data Analysis
 - Python
 - SQL
 - Pandas
@@ -162,139 +137,114 @@ The roadmap is intentionally designed to progress from:
 - Matplotlib
 - Seaborn
 
-## Machine Learning
-
-- Scikit-learn
-- Supervised Learning
-- Classification
+### Statistics & Machine Learning
+- Exploratory Data Analysis
+- Statistical Analysis
 - Regression
+- Classification
 - Feature Engineering
+- Cross-Validation
 - Model Evaluation
 - Imbalanced Classification
 
-## Deep Learning
-
+### Deep Learning & AI
 - TensorFlow
 - PyTorch
-- Neural Networks
-- Deep Learning
-
-## NLP & Generative AI
-
 - Natural Language Processing
 - Large Language Models
+- Generative AI
 - Retrieval-Augmented Generation
 - Embeddings
 - LangChain
 - LangGraph
 - AI Agents
 
-## ML Engineering
-
+### Software & ML Engineering
 - FastAPI
 - REST APIs
+- Git and GitHub
 - Docker
-- Git
-- GitHub
+- Automated Testing
+- Model Serialization
 
-## MLOps
-
+### Cloud & MLOps
+- Cloud Fundamentals
 - MLflow
 - CI/CD
-- Cloud
 - Model Deployment
 - Monitoring
 - Production ML Workflows
 
----
-
-# 🔬 How I Approach AI/ML Projects
-
-I aim to demonstrate an end-to-end engineering mindset rather than focusing only on model training.
-
-```text
-Business Problem
-       ↓
-Data Understanding
-       ↓
-Data Collection
-       ↓
-Data Cleaning
-       ↓
-Exploratory Data Analysis
-       ↓
-Feature Engineering
-       ↓
-Model Development
-       ↓
-Model Evaluation
-       ↓
-Error Analysis
-       ↓
-API / Application
-       ↓
-Docker
-       ↓
-Cloud Deployment
-       ↓
-Monitoring & MLOps
-```
+*Skills and technologies will be demonstrated progressively through project implementation. Planned technologies are not presented as completed project experience.*
 
 ---
 
-# 📊 Portfolio Highlights
+## 🔬 End-to-End Project Development Approach
+
+Each project follows a workflow appropriate to its problem and requirements.
+
+**Business Problem Understanding**
+↓
+**Data Collection and Understanding**
+↓
+**Data Cleaning and Validation**
+↓
+**Exploratory Data Analysis**
+↓
+**Statistical Analysis and Feature Engineering**
+↓
+**Model Development and Experimentation**
+↓
+**Cross-Validation and Model Evaluation**
+↓
+**Model Selection and Interpretation**
+↓
+**API / Application Development**
+↓
+**Testing and Deployment**
+↓
+**Monitoring and Continuous Improvement**
+
+Not every project requires a predictive model or production deployment. The technical approach is selected based on the problem being solved.
+
+---
+
+## 📊 Portfolio Highlights
 
 ### Data Analysis
-
-- 541K+ retail transaction records analyzed
-- Data quality and anomaly investigation
-- Customer segmentation
-- Product and geographic analysis
-- Sales trend analysis
+- Analysis of 541K+ retail transaction records
+- Data-quality validation and anomaly investigation
+- Customer segmentation and purchasing behaviour analysis
+- Product, geographic, and sales trend analysis
 
 ### Machine Learning
-
-- Imbalanced fraud classification
-- Threshold optimization
-- ROC-AUC evaluation
-- Precision/recall analysis
-- Model persistence
+- Imbalanced classification
+- Regression and predictive modelling
+- Feature engineering
+- Threshold analysis and model evaluation
+- Model persistence and prediction APIs
 
 ### AI Engineering
+Planned practical work involving:
+- NLP and text processing
+- Embeddings and vector search
+- Retrieval-Augmented Generation
+- LLM applications and tool use
+- API-based AI applications
 
-Upcoming projects will progressively introduce:
-
+### Production Engineering
+Progressively developing:
 - FastAPI
 - Docker
 - Cloud deployment
+- Automated testing
 - CI/CD
-- MLflow
-- RAG
-- Vector databases
-- LLM applications
-- AI agents
-- Production MLOps
+- MLflow and MLOps
+- Monitoring and reproducible workflows
 
 ---
 
-# 🎯 Career Focus
-
-I'm interested in roles involving:
-
-- AI/ML Engineering
-- Data Science
-- Machine Learning
-- Generative AI
-- NLP
-- MLOps
-- AI Engineering
-- FinTech
-- Banking Analytics
-- Intelligent Automation
-
----
-
-# 📂 Repository Structure
+## 📂 Repository Structure
 
 ```text
 AI-ML-Portfolio/
@@ -303,87 +253,56 @@ AI-ML-Portfolio/
 │   └── React/Vite portfolio website
 │
 ├── backend/
-│   └── APIs for ML applications
+│   └── Backend application components
 │
 ├── projects/
 │   ├── 01-python-data-analysis/
 │   ├── 02-data-cleaning-eda/
 │   ├── 03-house-price-prediction/
 │   ├── 04-customer-churn-ml/
-│   ├── 05-credit-card-fraud-detection/
-│   ├── 06-deep-learning-image-classification/
-│   ├── 07-nlp-text-classification/
-│   ├── 08-rag-document-assistant/
-│   ├── 09-llm-ai-agent/
-│   └── 10-mlops-production-pipeline/
+│   ├── 05-rag-document-assistant/
+│   └── 06-mlops-production-pipeline/
 │
 ├── models/
-│   └── trained ML models
+│   └── Saved machine learning models
 │
 ├── data/
-│   └── shared datasets / data resources
+│   └── Shared datasets and resources
 │
 ├── README.md
 └── .gitignore
 ```
 
----
-
-# 📈 What This Portfolio Demonstrates
-
-The goal of this portfolio is to demonstrate progression across five major areas:
-
-### 1. Data Understanding
-
-Ability to inspect, clean, validate, and interpret real-world datasets.
-
-### 2. Machine Learning
-
-Ability to build, evaluate, and interpret machine learning models.
-
-### 3. AI Engineering
-
-Ability to turn models into usable applications and APIs.
-
-### 4. Production Engineering
-
-Ability to work with Docker, cloud infrastructure, CI/CD, and deployment workflows.
-
-### 5. Modern AI
-
-Ability to build applications using LLMs, RAG, embeddings, agents, and related AI engineering techniques.
+Individual project folders contain their own notebooks, source code, documentation, requirements, and tests where applicable.
 
 ---
 
-# 🤝 Connect With Me
+## 🎯 Career Interests
 
-- LinkedIn: https://www.linkedin.com/in/boreddygarisiddeswarreddy/
-- Portfolio: https://ai-ml-portfolio-rose.vercel.app
-- GitHub: https://github.com/SiddeswarReddyAIML
-- Email: siddeswarreddyboreddygari@gmail.com
+Interested in opportunities involving:
 
----
+- Data Analyst
+- Junior Data Scientist
+- Machine Learning Engineer
+- AI/ML Engineer
+- Applied AI
+- MLOps and ML Platform Engineering
 
-## ⭐ Recruiter Quick View
+**Primary technical foundation:** Python, SQL, Data Analysis, Statistics, and Machine Learning.
 
-**Current role:** AI ML Computational Science Associate — Accenture
-
-**Target roles:** AI/ML Engineer • Data Scientist • ML Engineer • AI Engineer • MLOps
-
-**Primary interests:** Machine Learning • Data Science • Generative AI • NLP • MLOps • FinTech
-
-**Core language:** Python
-
-**Data:** SQL • Pandas • NumPy
-
-**ML:** Scikit-learn • Classification • Regression • Model Evaluation
-
-**AI:** NLP • LLMs • RAG • LangChain • LangGraph
-
-**Engineering:** FastAPI • Docker • Git/GitHub
-
-**MLOps:** MLflow • CI/CD • Cloud • Deployment
+Open to opportunities across industries.
 
 ---
 
-> Building continuously. Learning deeply. Engineering toward production.
+## 🌐 Connect With Me
+
+- **Portfolio:** https://ai-ml-portfolio-rose.vercel.app/
+- **GitHub:** https://github.com/SiddeswarReddyAIML
+- **LinkedIn:** https://www.linkedin.com/in/boreddygarisiddeswarreddy/
+- **Email:** siddeswarreddyboreddygari@gmail.com
+
+---
+
+**Built and maintained by Boreddygari Siddeswar Reddy.**
+
+*Continuously learning, building, and improving through practical projects.*
